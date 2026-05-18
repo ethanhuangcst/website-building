@@ -1,0 +1,11 @@
+/* SDD 页面 - 侧边栏悬浮（v8: 克隆+滚动条补偿） */
+.sdd-floating {
+    box-sizing: border-box !important;
+}
+
+/* 移动端取消悬浮 */
+@media (max-width: 768px) {
+    .sdd-floating {
+        display: none !important;
+    }
+}

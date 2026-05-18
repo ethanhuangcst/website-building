@@ -1,0 +1,676 @@
+/* ============================================
+Additional CSS — 2study.ai
+============================================ */
+
+/* --- 全站主标题使用 Noto Sans Bold (700) --- */
+.tlg-header-single .tlg-header-title,
+.tlg-header-single .heading-title,
+.tlg-header-single h1,
+.tlg-header-single h2,
+.tlg-header-single [class*="title"],
+.tlg-header-single .header-title,
+.page-title,
+.entry-title {
+    font-family: 'Noto Sans SC', 'Noto Sans TC', sans-serif !important;
+    font-weight: 700 !important;
+}
+
+/* --- 全站副标题使用 Noto Sans Medium (500) --- */
+.tlg-header-single .lead,
+.tlg-header-single .subtitle,
+.tlg-header-single [class*="subtitle"],
+.tlg-header-single .heading-title + *,
+.lead.subtitle {
+    font-family: 'Noto Sans SC', 'Noto Sans TC', sans-serif !important;
+    font-weight: 500 !important;
+    font-style: normal !important;
+}
+
+/* --- Home Hero：主标题 + 居中 --- */
+#hero .tlg-header-title,
+#hero .header-title,
+#hero h1,
+#hero h2,
+#hero .title,
+#hero [class*="title"],
+#hero span {
+    font-family: 'Noto Sans SC', 'Noto Sans TC', sans-serif !important;
+    font-weight: 700 !important;
+    text-align: center;
+}
+
+/* --- Home Hero：副标题 + 取消斜体 + 居中 --- */
+#hero .lead,
+#hero .heading-title + .lead {
+    font-family: 'Noto Sans SC', 'Noto Sans TC', sans-serif !important;
+    font-weight: 500 !important;
+    font-style: normal !important;
+    text-align: center;
+}
+
+/* --- Portfolio："社区作品" --- */
+#portfolio .heading-title,
+#portfolio [class*="portfolio"] [class*="title"] {
+    font-family: 'Noto Sans SC', 'Noto Sans TC', sans-serif !important;
+    font-weight: 500 !important;
+}
+
+/* ===== Logo 滚动显隐 ===== */
+.logo.logo-dark,
+.logo.logo-light {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.logo.logo-dark[style*="opacity: 0"],
+.logo.logo-light[style*="opacity: 0"] {
+    transform: translateY(-5px);
+}
+
+/* ===== WeChat modal ===== */
+.wechat-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.72);
+    padding: 20px;
+}
+
+.wechat-modal.is-active {
+    display: block;
+}
+
+.wechat-modal-content {
+    position: relative;
+    max-width: 360px;
+    margin: 8vh auto 0;
+    background: #fff;
+    padding: 28px 24px 24px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.wechat-close {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    border: 0;
+    background: transparent;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    color: #333;
+    padding: 0;
+}
+
+#wechat-modal-body p {
+    margin: 0 0 12px;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#wechat-modal-body img {
+    max-width: 220px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ============================================
+Language Switcher
+============================================ */
+
+@media (min-width: 768px) {
+
+    .nav-bar li.pll-parent-menu-item {
+        position: relative !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        align-self: center !important;
+        height: 64px !important;
+        vertical-align: middle !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+    }
+
+    /* 父菜单 ul 强制垂直居中所有项 */
+    .nav-bar ul.menu {
+        align-items: center !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > a {
+        display: inline-flex !important;
+        align-items: center !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        gap: 8px !important;
+        height: 64px !important;
+        padding: 0 15px !important;
+        margin: 0 !important;
+        background: transparent !important;
+        border: 0 !important;
+        box-shadow: none !important;
+        text-decoration: none !important;
+        text-transform: none !important;
+        font-family: inherit !important;
+        font-size: 15px !important;
+        font-style: normal !important;
+        font-weight: 400 !important;
+        line-height: 1 !important;
+        letter-spacing: 0 !important;
+        color: #f5f5f7 !important;
+        white-space: nowrap !important;
+    }
+
+    /* 滚动后浅色导航高度缩小为 50px */
+    body.site-scrolled .nav-bar li.pll-parent-menu-item {
+        height: 50px !important;
+    }
+
+    body.site-scrolled .nav-bar li.pll-parent-menu-item > a {
+        height: 50px !important;
+        color: #1d1d1f !important;
+    }
+
+    body.site-scrolled .nav-bar li.pll-parent-menu-item > a::after {
+        color: #1d1d1f !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > a img {
+        width: 22px !important;
+        height: 15px !important;
+        display: inline-flex !important;
+        align-self: center !important;
+        object-fit: cover !important;
+        border-radius: 2px !important;
+        margin: 0 !important;
+        flex: 0 0 22px !important;
+        border: 1px solid rgba(0,0,0,0.12) !important;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.22) !important;
+        vertical-align: middle !important;
+        position: relative !important;
+        top: 0 !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > a span {
+        display: none !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > a::before {
+        content: none !important;
+        display: none !important;
+    }
+
+    html[lang^="zh-CN"] .nav-bar li.pll-parent-menu-item > a::after,
+    html[lang="cn"] .nav-bar li.pll-parent-menu-item > a::after { content: "CN" !important; }
+    html[lang^="zh-TW"] .nav-bar li.pll-parent-menu-item > a::after,
+    html[lang="tw"] .nav-bar li.pll-parent-menu-item > a::after { content: "TW" !important; }
+    html[lang^="zh-HK"] .nav-bar li.pll-parent-menu-item > a::after,
+    html[lang="hk"] .nav-bar li.pll-parent-menu-item > a::after { content: "HK" !important; }
+    html[lang^="en"] .nav-bar li.pll-parent-menu-item > a::after { content: "EN" !important; }
+
+    .nav-bar li.pll-parent-menu-item > a::after {
+        display: inline-block !important;
+        font-family: inherit !important;
+        font-size: 15px !important;
+        font-style: normal !important;
+        font-weight: 400 !important;
+        line-height: 1 !important;
+        color: #f5f5f7 !important;
+        letter-spacing: 0 !important;
+        vertical-align: middle !important;
+        margin-left: 0 !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav {
+        position: absolute !important;
+        top: 100% !important;
+        right: 0 !important;
+        left: auto !important;
+        transform: none !important;
+        width: 96px !important;
+        min-width: 96px !important;
+        max-width: 96px !important;
+        padding: 6px !important;
+        margin: 0 !important;
+        background: rgba(22, 27, 34, 0.96) !important;
+        border: 1px solid rgba(255,255,255,0.08) !important;
+        border-radius: 10px !important;
+        box-shadow: 0 10px 24px rgba(0,0,0,0.28) !important;
+        backdrop-filter: blur(10px) !important;
+        -webkit-backdrop-filter: blur(10px) !important;
+        overflow: hidden !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav::before {
+        content: "" !important;
+        position: absolute !important;
+        top: -12px !important;
+        left: 0 !important;
+        right: 0 !important;
+        height: 12px !important;
+        background: transparent !important;
+        display: block !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: transparent !important;
+        border: 0 !important;
+        box-shadow: none !important;
+        height: auto !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li > a {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 8px !important;
+        width: 84px !important;
+        min-width: 84px !important;
+        max-width: 84px !important;
+        height: 34px !important;
+        padding: 0 10px !important;
+        margin: 0 !important;
+        background: transparent !important;
+        border: 0 !important;
+        border-radius: 7px !important;
+        box-shadow: none !important;
+        text-decoration: none !important;
+        text-transform: none !important;
+        font-family: inherit !important;
+        font-size: 14px !important;
+        font-style: normal !important;
+        font-weight: 400 !important;
+        line-height: 1 !important;
+        letter-spacing: 0 !important;
+        color: #f5f5f7 !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li > a span {
+        display: none !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li > a img {
+        width: 18px !important;
+        height: 12px !important;
+        display: block !important;
+        object-fit: cover !important;
+        border-radius: 2px !important;
+        margin: 0 !important;
+        flex: 0 0 18px !important;
+        border: 1px solid rgba(255,255,255,0.14) !important;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.2) !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li.lang-item-cn > a::after { content: "CN" !important; }
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li.lang-item-tw > a::after { content: "TW" !important; }
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li.lang-item-hk > a::after { content: "HK" !important; }
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li.lang-item-en > a::after { content: "EN" !important; }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li > a::after {
+        display: inline-block !important;
+        font-family: inherit !important;
+        font-size: 14px !important;
+        font-style: normal !important;
+        font-weight: 400 !important;
+        line-height: 1 !important;
+        color: #f5f5f7 !important;
+        letter-spacing: 0 !important;
+        vertical-align: middle !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li:hover > a {
+        background: rgba(255,255,255,0.08) !important;
+        color: #ffffff !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li.current-lang > a {
+        background: rgba(255,255,255,0.10) !important;
+        color: #ffffff !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item ul,
+    .nav-bar li.pll-parent-menu-item li,
+    .nav-bar li.pll-parent-menu-item a {
+        text-shadow: none !important;
+        font-style: normal !important;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .wechat-modal-content {
+        max-width: 300px;
+        margin-top: 12vh;
+        padding: 22px 18px 18px;
+    }
+
+    #wechat-modal-body img {
+        max-width: 200px;
+    }
+
+    .nav-bar li.pll-parent-menu-item > a {
+        font-size: 14px !important;
+        font-weight: 400 !important;
+        gap: 6px !important;
+        height: 38px !important;
+        padding: 0 8px !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > a img {
+        width: 16px !important;
+        height: 11px !important;
+        flex: 0 0 16px !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > a::after {
+        font-size: 14px !important;
+        font-weight: 400 !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav {
+        width: 90px !important;
+        min-width: 90px !important;
+        max-width: 90px !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li > a {
+        width: 78px !important;
+        min-width: 78px !important;
+        max-width: 78px !important;
+        height: 32px !important;
+        font-size: 13px !important;
+        font-weight: 400 !important;
+        padding: 0 8px !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li > a img {
+        width: 16px !important;
+        height: 11px !important;
+        flex: 0 0 16px !important;
+    }
+
+    .nav-bar li.pll-parent-menu-item > ul.subnav > li > a::after {
+        font-size: 13px !important;
+        font-weight: 400 !important;
+    }
+}
+
+/* ============================================
+SDD工具表头
+============================================ */
+.sdd-table thead th {
+  background: #f5f5f7;
+  color: #6e6e73;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e5ea;
+  border-right: 1px solid #e5e5ea;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.sdd-table thead th:last-child {
+  border-right: none;
+}
+
+.sdd-table tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e5ea;
+  border-right: 1px solid #e5e5ea;
+  vertical-align: middle;
+  color: #1d1d1f;
+}
+
+.sdd-table tbody td:last-child {
+  border-right: none;
+}
+
+.sdd-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===========================================打勾、不打勾、打叉的checklist
+============================================ */
+
+/* ============================================
+SDD 表格样式
+============================================ */
+.sdd-table thead th {
+  background: #f5f5f7;
+  color: #6e6e73;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e5ea;
+  border-right: 1px solid #e5e5ea;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.sdd-table thead th:last-child {
+  border-right: none;
+}
+
+.sdd-table tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e5ea;
+  border-right: 1px solid #e5e5ea;
+  vertical-align: middle;
+  color: #1d1d1f;
+}
+
+.sdd-table tbody td:last-child {
+  border-right: none;
+}
+
+.sdd-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ============================================
+SDD Checklist (div + span, 不依赖 ul/li)
+============================================ */
+.sdd-checklist {
+  margin: 6px 0 0;
+}
+
+.sdd-checklist .sdd-check-check,
+.sdd-checklist .sdd-check-empty,
+.sdd-checklist .sdd-check-cross {
+  display: block;
+  padding-left: 28px;
+  position: relative;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.sdd-checklist .sdd-check-check::before,
+.sdd-checklist .sdd-check-empty::before,
+.sdd-checklist .sdd-check-cross::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border: 2px solid #c7c7cc;
+  border-radius: 4px;
+}
+
+.sdd-checklist .sdd-check-check::after {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 20px;
+  height: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1d1d1f;
+  text-align: center;
+  line-height: 20px;
+}
+
+.sdd-checklist .sdd-check-cross::after {
+  content: "✕";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 20px;
+  height: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1d1d1f;
+  text-align: center;
+  line-height: 20px;
+}
+
+/* Terminal — Copy Code button style */
+.ss-terminal {
+    background: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    display: block;
+}
+.ss-terminal-header {
+    display: flex;
+    align-items: center;
+    background: #1e1e1e;
+    border-bottom: none;
+    padding: 10px 16px;
+}
+.ss-terminal-dots, .ss-terminal-lang { display: none; }
+.ss-terminal-copy {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #e5e5e5 !important;
+    background: #3a3a3a !important;
+    border: 1px solid #555 !important;
+    border-radius: 8px !important;
+}
+.ss-terminal-copy:hover { background: #4a4a4a !important; color: #fff !important; }
+.ss-terminal-copy.copied { color: #4ade80 !important; border-color: rgba(74,222,128,0.4) !important; }
+.ss-terminal-code {
+    background: #1e1e1e !important;
+    border: none !important;
+    border-left: none !important;
+    box-shadow: none !important;
+    padding: 4px 20px 16px;
+    font-size: 14px;
+    color: #e5e5e5 !important;
+}
+.ss-terminal-code code {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #e5e5e5 !important;
+}
+
+/* Tab 内容区背景白色 */
+.vc_tta-panels-container .vc_tta-panel-body {
+    background: #ffffff !important;
+}
+
+/* ============================================
+sdd.trial.1 — Tab 边框
+============================================ */
+#sdd-trial-tabs {
+    border: 1px solid #e5e5ea;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* ============================================
+The Post Grid — 统一缩略图高度
+============================================ */
+.rt-tpg-container .rt-holder .rt-row {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: flex-start !important;
+}
+.rt-tpg-container .rt-holder .rt-row > .rt-col-sm-4 {
+    flex: 0 0 320px !important;
+    width: 320px !important;
+    max-width: 320px !important;
+}
+.rt-tpg-container .rt-holder .rt-row > .rt-col-sm-8 {
+    flex: 1 1 0 !important;
+    width: auto !important;
+    max-width: none !important;
+    min-width: 0 !important;
+}
+.rt-tpg-container .rt-img-holder {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 213px !important;
+    overflow: hidden !important;
+}
+.rt-tpg-container .rt-img-holder img {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+/* ============================================
+SDD — 返回首页按钮
+============================================ */
+.sdd-btn-home {
+    display: inline-block;
+    padding: 9px 32px;
+    background: #fff;
+    color: #e69b00 !important;
+    border: 1.5px solid #e69b00 !important;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+.sdd-btn-home:hover {
+    background: #e69b00 !important;
+    color: #fff !important;
+}
+
+/* ============================================
+pen-lite portfolio — gallery
+============================================ */
+.pen-lite-gallery {
+    border: 2px solid #e5e5ea;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 16px 0;
+}
+.pen-lite-gallery .gallery {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+}
+.pen-lite-gallery .gallery-item:first-child {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+.pen-lite-gallery .gallery-item:last-child {
+    padding-right: 0 !important;
+    margin-right: 0 !important;
+}
