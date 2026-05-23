@@ -488,13 +488,10 @@ CodeBuddy CN</td>
 <div></div>
 </div>
 </div>
-<<<<<<< HEAD
 <h5></h5>
-<br />
-<h5 class="sdd-sub-title"><strong> <br />Windows 用户需要手动</strong><strong>安裝 Git （过程中需要重启电脑）</strong></h5>
-=======
-<h5 class="sdd-sub-title"><strong>安裝 Git（ Windows 用户 ）</strong></h5>
->>>>>>> 9d55fddaf66c2439f5978b7fe50fd67ab786d746
+&nbsp;
+<h5 class="sdd-sub-title"><strong>
+Windows 用户需要手动</strong><strong>安裝 Git （过程中需要重启电脑）</strong></h5>
 <div class="sdd-table-wrap">
 <h5>第一步：打开 CMD 工具，快捷键  Windows + R</h5>
 <img class="alignleft size-full wp-image-5007" src="https://2study.ai/wp-content/uploads/2015/10/1-1.png" alt="" width="1152" height="615" />
