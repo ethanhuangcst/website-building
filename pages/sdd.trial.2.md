@@ -489,9 +489,8 @@ CodeBuddy CN</td>
 </div>
 </div>
 <h5></h5>
-&nbsp;
-<h5 class="sdd-sub-title"><strong>
-Windows 用户需要手动</strong><strong>安裝 Git （过程中需要重启电脑）</strong></h5>
+<br />
+<h5 class="sdd-sub-title"><strong> <br />Windows 用户需要手动</strong><strong>安裝 Git （过程中需要重启电脑）</strong></h5>
 <div class="sdd-table-wrap">
 <h5>第一步：打开 CMD 工具，快捷键  Windows + R</h5>
 <img class="alignleft size-full wp-image-5007" src="https://2study.ai/wp-content/uploads/2015/10/1-1.png" alt="" width="1152" height="615" />
@@ -580,7 +579,7 @@ Windows 用户需要手动</strong><strong>安裝 Git （过程中需要重启�
  	<li>打开安装界面，用 <strong>↑ ↓ 方向键</strong> 选择 IDE<strong>（我们选择最下方 CodeBuddy）</strong></li>
 </ul>
 <img class="alignnone size-full wp-image-4980" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.3.png" alt="" width="800" height="600" />
-<div style="background: #fec41c; padding: 12px 16px; border-radius: 6px; margin: 12px 0;"><strong>此步骤非常重要：一定不要忘记按一次空格键，看到 CodeBuddy CN 选项前面加了红色圆点，才表示选中了。</strong>如果不按空格键，虽然当前高亮显示的是 CodeBuddy CN，实际安装会是第一个选项 Cursor。</div>
+<div style="background: #fec41c; padding: 12px 16px; border-radius: 6px; margin: 12px 0;"><strong>此步骤非常重要：一定不要忘记按一次空格键，看到 CodeBuddy CN 选项前面加了绿色圆点，才表示选中了。</strong>如果不按空格键，虽然当前高亮显示的是 CodeBuddy CN，实际安装会是第一个选项 Cursor。</div>
 <img class="alignnone size-full wp-image-4983" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.5.png" alt="" width="800" height="600" />
 <h5 style="clear: both;"><strong>等待一会后，安装完成</strong></h5>
 <img class="alignnone size-full wp-image-4984" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.6.png" alt="" width="800" height="600" />
