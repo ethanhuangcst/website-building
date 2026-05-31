@@ -620,7 +620,8 @@ The Post Grid — 统一缩略图高度
     display: block !important;
     position: relative !important;
     width: 100% !important;
-    height: 213px !important;
+    aspect-ratio: 3 / 2 !important;
+    height: auto !important;
     overflow: hidden !important;
 }
 .rt-tpg-container .rt-img-holder img {
