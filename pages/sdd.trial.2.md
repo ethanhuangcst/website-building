@@ -1,24 +1,15 @@
-[vc_row][vc_column][vc_column_text css=""]
-<div style="text-align: left; margin-bottom: 16px;"><a class="sdd-btn-home" href="https://2study.ai#events">返回首页</a></div>
-<h4 class="cvGsUA direction-ltr align-start para-style-body"><span class="a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none">  </span></h4>
-[/vc_column_text][tlg_header_single fullscreen="fullscreen-off" hide_on_scroll="scrolled-no-hide" padding="pt0" icon=""]<img class="aligncenter size-full wp-image-4818" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/1200x375.sdd_.trial_.quality.jpg" alt="" width="1200" height="375" />[/tlg_header_single][tlg_spacer height="18"][vc_column_text css=""]
-<h4 style="text-align: left; margin-bottom: 16px;"></h4>
+[vc_row][vc_column][vc_column_text css=""]<div style="text-align: left; margin-bottom: 16px;"><a class="sdd-btn-home" href="https://2study.ai#events">返回首页</a></div>
+<h4 class="cvGsUA direction-ltr align-start para-style-body"><span class="a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none">  </span></h4>[/vc_column_text][tlg_header_single fullscreen="fullscreen-off" hide_on_scroll="scrolled-no-hide" padding="pt0" icon=""]<img class="aligncenter size-full wp-image-4818" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/1200x375.sdd_.trial_.quality.jpg" alt="" width="1200" height="375" />[/tlg_header_single][tlg_spacer height="18"][vc_column_text css=""]<h4 style="text-align: left; margin-bottom: 16px;"></h4>
 <div style="margin: 16px 0 28px; padding: 12px; background: #fec41c; color: #414260; border-radius: 6px; line-height: 1.75; font-size: 16px;">
 <h4>【第二期】2026年5月23日 晚 20:00-22:00</h4>
 </div>
 <h4>  体验课内容:</h4>
 <h5>  1. 什么是智能体编程与SDD，以及为什么不用Vibe Coding</h5>
 <h5>  2. 工具链与开发环境安装</h5>
-<h5>  3. 实战体验：20分钟，无需编程经验，从想法到实现一个完整功能</h5>
-[/vc_column_text][vc_column_text css=""]
-<div style="margin: 16px 0 28px; padding: 16px; background: #fec41c; color: #414260; border-radius: 6px; line-height: 1.75; font-size: 16px;">关于<b>“木刀道场”</b>：
+<h5>  3. 实战体验：20分钟，无需编程经验，从想法到实现一个完整功能</h5>[/vc_column_text][vc_column_text css=""]<div style="margin: 16px 0 28px; padding: 16px; background: #fec41c; color: #414260; border-radius: 6px; line-height: 1.75; font-size: 16px;">关于<b>“木刀道场”</b>：
 <b>木刀：</b>学习过程中使用“木刀”：都是免费的工具，无需翻墙，无需额外购买Token，虽不锋利，但足够学习使用。
-<b>道场：</b>道场没有门槛，这里都是同伴。不论我们的背景是什么，一起交流、一起进步。业界最新经验、资讯会持续在群里更新。</div>
-[/vc_column_text][tlg_spacer layout="line" height="58"][vc_column_text css="" el_id="tool-prep"]
-<h4></h4>
-<h4>课前准备：</h4>
-[/vc_column_text][vc_tta_tabs title_tag="h4" active_section="1" el_id="sdd-trial-tabs"][vc_tta_section i_icon_fontawesome="fa fa-regular fa-comments" add_icon="true" title="自学：与 AI 沟通" tab_id="1778205591113-0e89b903-497d"][vc_column_text css=""]
-<div class="sdd-setup-guide">
+<b>道场：</b>道场没有门槛，这里都是同伴。不论我们的背景是什么，一起交流、一起进步。业界最新经验、资讯会持续在群里更新。</div>[/vc_column_text][tlg_spacer layout="line" height="58"][vc_column_text css="" el_id="tool-prep"]<h4></h4>
+<h4>课前准备：</h4>[/vc_column_text][vc_tta_tabs title_tag="h4" active_section="1" el_id="sdd-trial-tabs"][vc_tta_section i_icon_fontawesome="fa fa-regular fa-comments" add_icon="true" title="自学：与 AI 沟通" tab_id="1778205591113-0e89b903-497d"][vc_column_text css=""]<div class="sdd-setup-guide">
 <h5 class="sdd-sub-title"><strong># 1 准备你的日常 AI 工具箱</strong></h5>
 <div class="sdd-table-wrap">
 <table class="sdd-table">
@@ -209,9 +200,7 @@ Markdown 是一种轻量级标记语言，用简单的符号实现格式化，�
 [EN:] What is your name?</pre>
 <h5 class="sdd-sub-title"><strong># 5 挑战：写一个编辑提示词的提示词，或者把 PRD 转为 用户故事 + AC 的提示词</strong></h5>
 </div>
-<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>
-[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-computer" add_icon="true" title="电脑配置" tab_id="1778124287068-976b4292-8de2"][vc_column_text css=".vc_custom_1778217524572{border-radius: 4px !important;border-color: #3F3E3E !important;}"]
-<div class="sdd-setup-guide">
+<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-computer" add_icon="true" title="电脑配置" tab_id="1778124287068-976b4292-8de2"][vc_column_text css=".vc_custom_1778217524572{border-radius: 4px !important;border-color: #3F3E3E !important;}"]<div class="sdd-setup-guide">
 
 <!-- ========== 推荐电脑清单 ========== -->
 <h5 class="sdd-sub-title" style="text-align: left;"><strong>推荐电脑配置</strong></h5>
@@ -371,9 +360,7 @@ Markdown 是一种轻量级标记语言，用简单的符号实现格式化，�
 <div class="sdd-callout-body" style="text-align: left;"></div>
 </div>
 </div>
-<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>
-[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-laptop-code" add_icon="true" title="开发工具" tab_id="1778124287082-39ea2d6b-3882"][vc_column_text css=""]
-<div class="sdd-setup-guide">
+<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-laptop-code" add_icon="true" title="开发工具" tab_id="1778124287082-39ea2d6b-3882"][vc_column_text css=""]<div class="sdd-setup-guide">
 <h5 class="sdd-sub-title"><strong>协作工具</strong></h5>
 <div class="sdd-table-wrap">
 <table class="sdd-table">
@@ -503,9 +490,7 @@ CodeBuddy CN</td>
 
 <img class="alignleft size-full wp-image-5006" src="https://2study.ai/wp-content/uploads/2015/10/4-1.png" alt="" width="1179" height="1215" />
 <div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>
-</div>
-[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-database" add_icon="true" title="云数据库" tab_id="1778145514563-6449588e-0d18"][vc_column_text css="" font_size="16"]
-<div class="sdd-setup-guide">
+</div>[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-database" add_icon="true" title="云数据库" tab_id="1778145514563-6449588e-0d18"][vc_column_text css="" font_size="16"]<div class="sdd-setup-guide">
 <h5 class="sdd-sub-title"><strong>安装云端 Postgres 数据库</strong></h5>
 跟着以下步骤操作，安装开发时需要用到的云端 Postgres 数据库。
 <h5 style="clear: both;"><strong>第一步：打开 Neon 注册页面</strong></h5>
@@ -539,9 +524,7 @@ CodeBuddy CN</td>
 <img class="alignnone size-full" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.neon_.link_.jpg" alt="" width="800" height="600" />
 <h5>这样属于你自己的云端 Postgres 数据库就装好了</h5>
 </div>
-<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>
-[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-file-code" add_icon="true" title="装依赖包" tab_id="1778124398256-e9d2f2cf-bf9c"][vc_column_text css="" font_size="16"]
-<div class="sdd-setup-guide">
+<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-file-code" add_icon="true" title="装依赖包" tab_id="1778124398256-e9d2f2cf-bf9c"][vc_column_text css="" font_size="16"]<div class="sdd-setup-guide">
 <h5 class="sdd-sub-title"><strong>安装所需的依赖包</strong></h5>
 跟着以下步骤操作，全程只需复制粘贴，不需要任何编程基础。
 <h5 style="clear: both;"><strong>第一步：打开终端</strong></h5>
@@ -551,7 +534,7 @@ CodeBuddy CN</td>
  	<li>方法二：激活 Spotlight，搜索"终端" 或 "Terminal"，按回车</li>
  	<li>方法三：打开 Launchpad，在"其他"文件夹里找到"终端" 或 "Terminal"</li>
 </ul>
-<img class="alignnone size-full wp-image-4743" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2015/10/800x600.terminal.jpg" alt="" width="800" height="600" />
+<img class="alignnone size-full wp-image-4743" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2015/10/800x600.terminal.jpg" alt="" width="800" height="600">
 
 <strong>Windows 用户（两种方法任选一种）：</strong>
 <ul>
@@ -565,16 +548,16 @@ CodeBuddy CN</td>
 
 看到类似 <code>v22.0.0</code> 的版本号即表示已安装成功。
 
-<img class="alignnone size-full wp-image-4744" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2015/10/800x600.node_.version.jpg" alt="" width="800" height="600" />
+<img class="alignnone size-full wp-image-4744" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2015/10/800x600.node_.version.jpg" alt="" width="800" height="600">
 <h5 style="clear: both;"><strong>第三步：运行安装命令</strong></h5>
 把下面这条命令复制，粘贴到终端里，然后按回车。
 
 [terminal]npx sdd-env-cn@latest init[/terminal]
-<img class="alignnone size-full wp-image-4744" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.1.png" alt="" width="800" height="600" />
+<img class="alignnone size-full wp-image-4744" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.1.png" alt="" width="800" height="600">
 <ul>
  	<li>出现提示 “OK to proceed? (y)”， 输入 <strong>y</strong> 然后按回车。</li>
 </ul>
-<h5 style="clear: both;"><strong><img class="alignnone size-full wp-image-4979" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.2.png" alt="" width="800" height="600" />第四步：选择 IDE</strong></h5>
+<h5 style="clear: both;"><strong><img class="alignnone size-full wp-image-4979" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.2.png" alt="" width="800" height="600">第四步：选择 IDE</strong></h5>
 <ul>
  	<li>打开安装界面，用 <strong>↑ ↓ 方向键</strong> 选择 IDE<strong>（我们选择最下方 CodeBuddy）</strong></li>
 </ul>
@@ -582,12 +565,82 @@ CodeBuddy CN</td>
 <div style="background: #fec41c; padding: 12px 16px; border-radius: 6px; margin: 12px 0;"><strong>此步骤非常重要：一定不要忘记按一次空格键，看到 CodeBuddy CN 选项前面加了绿色圆点，才表示选中了。</strong>如果不按空格键，虽然当前高亮显示的是 CodeBuddy CN，实际安装会是第一个选项 Cursor。</div>
 <img class="alignnone size-full wp-image-4983" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.5.png" alt="" width="800" height="600" />
 <h5 style="clear: both;"><strong>等待一会后，安装完成</strong></h5>
-<img class="alignnone size-full wp-image-4984" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.6.png" alt="" width="800" height="600" />
+<img class="alignnone size-full wp-image-4984" style="display: block; clear: both; margin: 12px 0; max-width: 100%; height: auto;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.env_.6.png" alt="" width="800" height="600">
 
 </div>
-<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>
-[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-code" add_icon="true" title="示例程序" tab_id="1778124361328-874ab39c-7c95"][vc_column_text css="" font_size="14"]
-<div class="sdd-setup-guide">
+&nbsp;
+<h5 class="sdd-sub-title">若上述方法无法下载或速度较慢，可参考以下步骤切换至阿里云镜像仓库</h5>
+1.&nbsp;下载&nbsp;<a href="https://2study.ai/wp-content/uploads/2026/05/npm-switcher.js">npm-switcher</a>
+
+2. 打开终端机（Windows 用户：Windows 键 + R，输入「cmd」后回车　／　Mac 用户：Command + 空白键，搜寻「终端机」后回车）
+
+3. 请将 {你所在的目录} 替换为 npm-switcher.js 的实际路径，再执行以下指令
+
+[terminal]node {你所在的目录}/npm-switcher.js[/terminal]
+
+4. 直接回车或填写 aliyun&nbsp;的编号
+
+[terminal]
+
+C:\Users\Alex&gt;node C:\Users\Alex\Desktop\npm-switcher.js
+========================================
+NPM 倉庫切換工具
+========================================
+
+[1/4] 安裝 NRM...
+[完成] NRM 已安裝
+
+[2/4] 加入阿里雲倉庫...
+[完成] aliyun 倉庫已存在
+
+[3/4] 選擇倉庫...
+目前可用的倉庫：
+──────────────────────────────────────────────────
+1. npm *
+https://registry.npmjs.org/
+2. yarn
+https://registry.yarnpkg.com/
+3. tencent
+https://mirrors.tencent.com/npm/
+4. cnpm
+https://r.cnpmjs.org/
+5. taobao
+https://registry.npmmirror.com/
+6. npmMirror
+https://skimdb.npmjs.com/registry/
+7. huawei
+https://repo.huaweicloud.com/repository/npm/
+8. aliyun
+https://packages.aliyun.com/69f8bbbf7c12f71e8ca61e70/npm/sdd-env-cn/
+──────────────────────────────────────────────────
+* = 目前使用中
+
+請輸入編號或名稱切換倉庫 (預設: aliyun): <span style="color: #ff0000;">8</span>
+SUCCESS The registry has been changed to 'aliyun'.
+[完成] 已切換到 aliyun 倉庫
+
+[4/4] 登錄倉庫...
+[完成] 登錄成功（已寫入 .npmrc）
+
+----------------------------------------
+目前倉庫:
+https://packages.aliyun.com/69f8bbbf7c12f71e8ca61e70/npm/sdd-env-cn/
+
+========================================
+設定完成！
+========================================
+
+常用指令：
+nrm ls - 列出所有倉庫
+nrm use &lt;名稱&gt; - 切換倉庫
+nrm test - 測試各倉庫速度
+
+[/terminal]
+
+5.&nbsp;完成后再次执行
+
+[terminal]npx sdd-env-cn@latest init[/terminal]
+<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>[/vc_column_text][/vc_tta_section][vc_tta_section i_icon_fontawesome="fa fa-solid fa-code" add_icon="true" title="示例程序" tab_id="1778124361328-874ab39c-7c95"][vc_column_text css="" font_size="14"]<div class="sdd-setup-guide">
 <h5 class="sdd-sub-title"><strong>示例程序</strong></h5>
 <p class="sdd-sub-title"><span style="font-size: 15;">跟着以下步骤操作，通过运行示例作品，验证所有的工具、环境已正确配置。</span></p>
 
@@ -683,11 +736,6 @@ https://gitee.com/woodsw0rd/sdd-example-cn.git[/terminal]
 <ul>
  	<li>现在示例 web app "AI 故事接龙" 就成功运行起来了</li>
 </ul>
-<img class="alignnone size-full wp-image-4787" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.web_.app_.jpg" alt="" width="800" height="600" />
-
-</div>
-<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>
-[/vc_column_text][/vc_tta_section][/vc_tta_tabs][/vc_column][/vc_row][vc_row][vc_column][vc_column_text css=""]
-<div style="text-align: left; margin-bottom: 16px;"><a class="sdd-btn-home" href="https://2study.ai#events">返回首页</a></div>
-<h4 class="cvGsUA direction-ltr align-start para-style-body"><span class="a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none">  </span></h4>
-[/vc_column_text][/vc_column][/vc_row]
+<img class="alignnone size-full wp-image-4787" style="display: block; margin: 12px 0;" src="https://2study.ai/wp-content/uploads/2026/05/800x600.web_.app_.jpg" alt="" width="800" height="600" /></div>
+<div style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#tool-prep">↑ 返回顶部</a></div>[/vc_column_text][/vc_tta_section][/vc_tta_tabs][/vc_column][/vc_row][vc_row][vc_column][vc_column_text css=""]<div style="text-align: left; margin-bottom: 16px;"><a class="sdd-btn-home" href="https://2study.ai#events">返回首页</a></div>
+<h4 class="cvGsUA direction-ltr align-start para-style-body"><span class="a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none">  </span></h4>[/vc_column_text][/vc_column][/vc_row]

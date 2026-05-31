@@ -5,8 +5,9 @@
 | 编号 | 大模型/工具 | 说明 |
 |------|------------|------|
 | 1 | [Qwen（通义千问）](https://chat.qwen.ai) | 国内推荐：1. 不限流量 2. 百炼平台 token 价格低 3. 聪明程度 ok |
-| 2 | [Sublime Text 编辑器](https://www.sublimetext.com/download) | 可选：免费的 Markdown 编辑器，编写 Prompt 首选 |
-| 3 | [Markdown 语法小抄在线版](https://www.markdownguide.org/cheat-sheet/) / [Markdown 语法小抄下载](https://www.markdownguide.org/assets/markdown-cheat-sheet.md) | 建议阅读 + 收藏：Markdown 语法小抄，下载的文件可以用上面的 Sublime 打开 |
+| 2 | [HedgeDoc.pro](https://hedgedoc.pro) | 简单好用的多人在线 Markdown 编辑器|
+| 3 | [Sublime Text 编辑器](https://www.sublimetext.com/download) | 可选：免费的 Markdown 编辑器，编写 Prompt 首选 |
+| 4 | [Markdown 语法小抄在线版](https://www.markdownguide.org/cheat-sheet/) / [Markdown 语法小抄下载](https://www.markdownguide.org/assets/markdown-cheat-sheet.md) | 建议阅读 + 收藏：Markdown 语法小抄，下载的文件可以用上面的 Sublime 打开 |
 
 ---
 
