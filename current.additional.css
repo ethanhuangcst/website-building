@@ -540,7 +540,7 @@ SDD Checklist (div + span, 不依赖 ul/li)
     border-radius: 10px;
     overflow: hidden;
     width: 100%;
-    max-width: 800px;
+    max-width: none;
     box-sizing: border-box;
     display: block;
 }
@@ -586,6 +586,36 @@ SDD Checklist (div + span, 不依赖 ul/li)
 /* Tab 内容区背景白色 */
 .vc_tta-panels-container .vc_tta-panel-body {
     background: #ffffff !important;
+}
+
+/* SDD — 锚点跳转偏移，避免被固定头部遮挡 */
+#node-js-install {
+    scroll-margin-top: 120px;
+}
+
+/* SDD — 代码块等宽页面 */
+.sdd-setup-guide pre {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+}
+
+/* SDD — 图片等宽页面（与表格、代码块一致） */
+.sdd-setup-guide img {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    display: block !important;
+}
+
+/* SDD — 推荐电脑表格：统一行背景色 */
+.sdd-table-devices tbody tr {
+    background: #fff !important;
+}
+.sdd-table-devices .sdd-cat-cell {
+    background: #fff !important;
+    vertical-align: middle !important;
+    text-align: center !important;
 }
 
 /* ============================================
