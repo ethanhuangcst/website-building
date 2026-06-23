@@ -42,10 +42,12 @@ function polylng_logo_register_settings() {
     // 初始化默认值（仅在首次）
     add_option('pl_logo_dark_zh',   'https://2study.ai/wp-content/uploads/2026/04/logo.dark_.sc_.488x150.png');
     add_option('pl_logo_dark_tc',   'https://2study.ai/wp-content/uploads/2026/04/logo.dark_.tc_.488x150.png');
-    add_option('pl_logo_dark_en',   'https://2study.ai/wp-content/uploads/2026/04/logo.dark_.en_.488x150.png');
+    add_option('pl_logo_dark_en',   'https://2study.ai/wp-content/uploads/2026/06/logo.dark_.en_.488x150.woodensword.png');
+    update_option('pl_logo_dark_en',  'https://2study.ai/wp-content/uploads/2026/06/logo.dark_.en_.488x150.woodensword.png');
     add_option('pl_logo_light_zh',  'https://2study.ai/wp-content/uploads/2026/04/logo.light_.sc_.488x150.png');
     add_option('pl_logo_light_tc',  'https://2study.ai/wp-content/uploads/2026/04/logo.light_.tc_.488x150.png');
-    add_option('pl_logo_light_en',  'https://2study.ai/wp-content/uploads/2026/04/logo.light_.en_.488x150.png');
+    add_option('pl_logo_light_en',  'https://2study.ai/wp-content/uploads/2026/06/logo.light-.en_.488x150.woodensword.png.png');
+    update_option('pl_logo_light_en', 'https://2study.ai/wp-content/uploads/2026/06/logo.light-.en_.488x150.woodensword.png.png');
 }
 add_action('admin_init', 'polylng_logo_register_settings');
 
