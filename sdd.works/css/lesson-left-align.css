@@ -1,0 +1,63 @@
+/**
+ * sdd.works — Portfolio / lesson content left-align
+ * Paste into: Appearance → Customize → Additional CSS
+ * (or enqueue via WPCode CSS snippet)
+ *
+ * Fixes Roneous single-portfolio centering for lesson pages.
+ */
+
+/* Lesson content wrapper */
+.sdd-lesson,
+.sdd-lesson * {
+	text-align: left !important;
+}
+
+.sdd-lesson {
+	max-width: 960px;
+	margin: 0;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+	line-height: 1.75;
+	color: #222;
+}
+
+.sdd-lesson h1,
+.sdd-lesson h2,
+.sdd-lesson p {
+	text-align: left !important;
+}
+
+.sdd-lesson .btn,
+.sdd-lesson a.btn {
+	display: inline-block;
+	text-align: center !important; /* button label stays centered inside the button */
+}
+
+/* WPBakery tabs: force left alignment of tab headers + panels */
+.sdd-lesson-tabs.vc_tta-tabs,
+.sdd-lesson-tabs .vc_tta-tabs-container,
+.sdd-lesson-tabs .vc_tta-tabs-list,
+.sdd-lesson-tabs .vc_tta-panel-body,
+.sdd-lesson-tabs .vc_tta-title-text {
+	text-align: left !important;
+}
+
+.sdd-lesson-tabs .vc_tta-tabs-container {
+	display: block !important;
+	margin-left: 0 !important;
+	margin-right: auto !important;
+	float: none !important;
+}
+
+.sdd-lesson-tabs .vc_tta-tabs-list {
+	display: flex !important;
+	justify-content: flex-start !important;
+	float: none !important;
+	margin-left: 0 !important;
+}
+
+/* Broader override if theme centers the whole portfolio article */
+body.single-portfolio .main-container .post-content,
+body.single-portfolio article .post-content,
+body.single-portfolio .project-content {
+	text-align: left !important;
+}

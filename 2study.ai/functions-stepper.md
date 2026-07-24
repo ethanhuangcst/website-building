@@ -169,19 +169,114 @@ add_shortcode( 'step_info', 'stepper_callout_shortcode' );
 /* ────────────────────────────────────────────
    [terminal] — 终端代码块（带复制按钮）
    ──────────────────────────────────────────── */
+
+/**
+ * 还原 WordPress / WPBakery 实体与 wptexturize 字符
+ * 覆盖 &#8220; &#8221; &#8230; &#8216; &#8217; 等（有无分号、双重编码）
+ */
+function stepper_terminal_unescape_code( $code ) {
+    $code = (string) $code;
+
+    for ( $i = 0; $i < 3; $i++ ) {
+        $decoded = html_entity_decode( $code, ENT_QUOTES | ENT_HTML5, 'UTF-8' );
+        if ( $decoded === $code ) {
+            break;
+        }
+        $code = $decoded;
+    }
+
+    $map = array(
+        "\xe2\x80\x93" => '--',
+        "\xe2\x80\x94" => '---',
+        '&#8211;'      => '--',
+        '&#8211'       => '--',
+        '&#8212;'      => '---',
+        '&#8212'       => '---',
+        '&ndash;'      => '--',
+        '&mdash;'      => '---',
+        "\xe2\x80\xa6" => '...',
+        '&#8230;'      => '...',
+        '&#8230'       => '...',
+        '&hellip;'     => '...',
+        "\xe2\x80\x98" => "'",
+        "\xe2\x80\x99" => "'",
+        "\xe2\x80\x9a" => "'",
+        '&#8216;'      => "'",
+        '&#8216'       => "'",
+        '&#8217;'      => "'",
+        '&#8217'       => "'",
+        '&#8218;'      => "'",
+        '&#8218'       => "'",
+        '&lsquo;'      => "'",
+        '&rsquo;'      => "'",
+        '&sbquo;'      => "'",
+        "\xe2\x80\x9c" => '"',
+        "\xe2\x80\x9d" => '"',
+        "\xe2\x80\x9e" => '"',
+        '&#8220;'      => '"',
+        '&#8220'       => '"',
+        '&#8221;'      => '"',
+        '&#8221'       => '"',
+        '&#8222;'      => '"',
+        '&#8222'       => '"',
+        '&ldquo;'      => '"',
+        '&rdquo;'      => '"',
+        '&bdquo;'      => '"',
+        "\xc2\xa0"     => ' ',
+        '&nbsp;'       => ' ',
+        '&#160;'       => ' ',
+        '&#160'        => ' ',
+        '&#038;'       => '&',
+        '&#038'        => '&',
+        '&#39;'        => "'",
+        '&#39'         => "'",
+    );
+    $code = str_replace( array_keys( $map ), array_values( $map ), $code );
+
+    $code = preg_replace_callback(
+        '/&#(\d+);?/',
+        static function ( $m ) {
+            $n   = (int) $m[1];
+            $map = array(
+                160  => ' ',
+                8211 => '--',
+                8212 => '---',
+                8216 => "'",
+                8217 => "'",
+                8218 => "'",
+                8220 => '"',
+                8221 => '"',
+                8222 => '"',
+                8230 => '...',
+            );
+            if ( isset( $map[ $n ] ) ) {
+                return $map[ $n ];
+            }
+            if ( $n > 0 && $n < 128 ) {
+                return chr( $n );
+            }
+            if ( function_exists( 'mb_convert_encoding' ) ) {
+                $char = mb_convert_encoding( '&#' . $n . ';', 'UTF-8', 'HTML-ENTITIES' );
+                if ( is_string( $char ) && '' !== $char && $char !== '&#' . $n . ';' ) {
+                    return $char;
+                }
+            }
+            return $m[0];
+        },
+        $code
+    );
+
+    return $code;
+}
+
 function stepper_terminal_shortcode( $atts, $content = null ) {
     $atts = shortcode_atts( array(
         'lang' => 'bash',
     ), $atts, 'terminal' );
 
-    // 清理 WordPress 自动格式化
-    $code = strip_tags( $content );
+    $code = strip_tags( (string) $content );
     $code = trim( $code );
-    // 还原 wptexturize 转义的符号
-    $code = str_replace( "\xe2\x80\x93", '--', $code ); // en-dash → --
-    $code = str_replace( '&#8211;', '--', $code );
-    $code = str_replace( "\xe2\x80\x94", '---', $code ); // em-dash → ---
-    $code = str_replace( '&#8212;', '---', $code );
+    $code = stepper_terminal_unescape_code( $code );
     $code = htmlspecialchars( $code, ENT_QUOTES, 'UTF-8' );
 
     $uid = 'term-' . uniqid();
@@ -199,6 +294,14 @@ function stepper_terminal_shortcode( $atts, $content = null ) {
          . '</div>';
 }
 add_shortcode( 'terminal', 'stepper_terminal_shortcode' );
+
+/** 禁止对 [terminal] / [setup_stepper] 内容做 wptexturize（避免 ... → &#8230;） */
+add_filter( 'no_texturize_shortcodes', function ( $shortcodes ) {
+    $shortcodes[] = 'terminal';
+    $shortcodes[] = 'setup_stepper';
+    $shortcodes[] = 'step';
+    return $shortcodes;
+} );
 
 
 /* ────────────────────────────────────────────
