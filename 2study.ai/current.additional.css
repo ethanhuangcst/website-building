@@ -583,6 +583,206 @@
     background: #ffffff !important;
 }
 
+/* SDD — callout boxes flush left (Today's team doc, Team steps) */
+.sdd-callout {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 14px 16px;
+    background: #f5f5f7;
+    border-radius: 6px;
+    line-height: 1.65;
+    text-align: left !important;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    clear: both;
+}
+
+.sdd-callout-yellow {
+    border-left: 4px solid #fec41c;
+}
+
+.sdd-callout-teal {
+    border-left: 4px solid #10b8d2;
+}
+
+/* Elevator pitch — two persona-style frames, equal width */
+.sdd-pitch-pair {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: stretch;
+    margin: 0 0 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.sdd-pitch-pair .sdd-pitch-col {
+    flex: 1 1 0;
+    min-width: min(100%, 280px);
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.sdd-pitch-pair .sdd-persona-frame {
+    margin-bottom: 0 !important;
+}
+
+.sdd-pitch-pair .sdd-persona-frame p,
+.sdd-pitch-pair .sdd-persona-card p {
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+}
+
+.sdd-pitch-kw,
+.sdd-pitch-lines strong.sdd-pitch-kw {
+    color: #c82333 !important;
+    font-weight: 700 !important;
+}
+
+.sdd-pitch-content {
+    color: #1d1d1f !important;
+    font-weight: 400 !important;
+    background: #f0f0f2;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.sdd-pitch-lines .sdd-pitch-kw,
+.sdd-pitch-lines strong.sdd-pitch-kw,
+.sdd-pitch-lines .sdd-pitch-content {
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+}
+
+.sdd-prompt-box {
+    margin: 0 0 8px;
+    padding: 16px 18px;
+    background: #fafafa;
+    border: 1px solid #e5e5ea;
+    border-radius: 8px;
+    border-left: 4px solid #10b8d2;
+    line-height: 1.65;
+    font-size: 14px;
+    color: #374151;
+    box-sizing: border-box;
+}
+
+/* Additional challenge — step table (inline styles in post; optional polish) */
+.sdd-agent-challenge .sdd-table tbody td {
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+}
+
+.sdd-persona-frame .sdd-table tbody td {
+    font-size: 15px !important;
+}
+
+.sdd-persona-frame p,
+.sdd-persona-frame li,
+.sdd-persona-frame span {
+    font-size: 15px !important;
+}
+
+/* WPBakery lesson tabs — card frame + tab bar */
+.sdd-lesson-tabs.vc_tta-container,
+.vc_tta-container.sdd-lesson-tabs,
+.sdd-lesson-tabs.vc_tta {
+    border: 1px solid #e5e5ea !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    background: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(65, 66, 96, 0.06);
+    margin: 0 0 20px !important;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+}
+
+.sdd-lesson-tabs .vc_tta-tabs-container {
+    background: #f5f5f7 !important;
+    border-bottom: 1px solid #e5e5ea !important;
+}
+.sdd-setup-tabs .vc_tta-tabs-container {
+    border-bottom: none !important;
+}
+
+.sdd-lesson-tabs .vc_tta-panels-container {
+    background: #ffffff !important;
+    border: none !important;
+}
+
+.sdd-lesson-tabs .vc_tta-panel-body {
+    padding: 18px 20px !important;
+}
+
+.sdd-lesson-tabs .vc_tta-panel-body .wpb_text_column > .wpb_wrapper {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.sdd-lesson-tabs .vc_tta-panel-body .vc_column-inner {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+/* Inner tlg_tabs (Markdown / S.T.A.R Prompt) — match shell gold and gray */
+.sdd-lesson-tabs .tabs-style-1 > .tabs {
+    display: flex !important;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 16px !important;
+    padding: 0 !important;
+}
+
+.sdd-lesson-tabs .tabs-style-1 > .tabs > li {
+    margin: 0 !important;
+    list-style: none;
+}
+
+.sdd-lesson-tabs .tabs-style-1 > .tabs .tab-title,
+.sdd-lesson-tabs .tabs-style-1 > .tabs .tab-title span {
+    background: #f5f5f7 !important;
+    color: #6b7280 !important;
+    border-color: #e5e5ea !important;
+}
+
+.sdd-lesson-tabs .tabs-style-1 > .tabs .tab-title {
+    display: inline-flex !important;
+    align-items: center;
+    min-height: 40px;
+    padding: 8px 16px !important;
+    border: 1px solid #e5e5ea !important;
+    border-radius: 6px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    cursor: pointer;
+}
+
+.sdd-lesson-tabs .tabs-style-1 > .tabs li:hover .tab-title,
+.sdd-lesson-tabs .tabs-style-1 > .tabs li:hover .tab-title span {
+    background: #fff3cd !important;
+    color: #414260 !important;
+    border-color: #fec41c !important;
+}
+
+.sdd-lesson-tabs .tabs-style-1 > .tabs li.active .tab-title,
+.sdd-lesson-tabs .tabs-style-1 > .tabs li.active .tab-title span {
+    background: #fec41c !important;
+    color: #414260 !important;
+    border-color: #fec41c !important;
+    font-weight: 700 !important;
+}
+
+.sdd-lesson-tabs .tabs-style-1 > .tabs .tab-title:focus-visible,
+.sdd-lesson-tabs .tabs-style-1 > .tabs li:focus-visible .tab-title {
+    outline: 2px solid #414260;
+    outline-offset: 2px;
+}
+
 /* SDD — 锚点跳转偏移，避免被固定头部遮挡 */
 #node-js-install {
     scroll-margin-top: 120px;
@@ -601,6 +801,14 @@
     max-width: none !important;
     height: auto !important;
     display: block !important;
+}
+
+/* SDD — 教程截图固定 800px 宽（覆盖上一规则） */
+.sdd-setup-guide img.sdd-img-w800,
+.sdd-shell-page .sdd-setup-guide img.sdd-img-w800 {
+    width: 800px !important;
+    max-width: 100% !important;
+    height: auto !important;
 }
 
 /* SDD — 推荐电脑表格：统一行背景色 */
@@ -710,4 +918,263 @@
 .pen-lite-gallery .gallery-item:last-child {
     padding-right: 0 !important;
     margin-right: 0 !important;
+}
+
+/* =====================================Shell workshop page — look only
+   Scoped to .sdd-shell-page in ai4po-en-shell.md
+============================================ */
+.sdd-shell-page {
+    color: #1d1d1f;
+    text-align: left;
+}
+
+.sdd-shell-page p,
+.sdd-shell-page li {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #1d1d1f;
+}
+
+.sdd-shell-page ol {
+    margin: 0 0 8px;
+    padding-left: 1.25em;
+}
+
+.sdd-shell-page ol li + li {
+    margin-top: 8px;
+}
+
+.sdd-shell-page .sdd-shell-meta {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #6b7280;
+}
+
+.sdd-shell-page.sdd-shell-section {
+    margin-top: 28px;
+    padding-top: 28px;
+    border-top: 1px solid #e5e5ea;
+}
+
+.sdd-shell-page .sdd-shell-badge {
+    display: inline-block;
+    max-width: 100%;
+    margin: 0 0 16px !important;
+    padding: 6px 14px;
+    background: #fec41c;
+    color: #414260;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    white-space: normal;
+}
+
+.sdd-shell-page .sdd-shell-hedgedoc {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 16px;
+}
+
+.sdd-shell-page .sdd-shell-hedgedoc .sdd-shell-badge {
+    margin: 0;
+}
+
+.sdd-shell-page .sdd-shell-mark {
+    width: 58px !important;
+    height: 58px !important;
+    max-width: 58px !important;
+    margin: 0 !important;
+    border-radius: 8px;
+    flex: 0 0 58px;
+    display: block !important;
+}
+
+.sdd-shell-page h3:not(.sdd-shell-badge),
+.sdd-shell-page h4,
+.sdd-shell-page .sdd-sub-title,
+.sdd-shell-page h4 span,
+.sdd-shell-page h4 strong,
+.sdd-shell-page .sdd-sub-title span,
+.sdd-shell-page .sdd-sub-title strong {
+    margin: 20px 0 12px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #1d1d1f;
+}
+
+.sdd-shell-page h4 span,
+.sdd-shell-page h4 strong,
+.sdd-shell-page .sdd-sub-title span,
+.sdd-shell-page .sdd-sub-title strong {
+    margin: 0;
+}
+
+.sdd-shell-page .sdd-sub-title + .sdd-sub-title {
+    margin-top: 12px;
+}
+
+.sdd-shell-page .sdd-lesson-card > .sdd-sub-title:first-child,
+.sdd-shell-page .sdd-lesson-card > .sdd-lesson-card__head:first-child {
+    margin-top: 0;
+}
+
+.sdd-shell-page .sdd-lesson-card__head {
+    margin: 0 0 12px;
+}
+
+.sdd-shell-page .sdd-lesson-card__head .sdd-sub-title {
+    margin: 0;
+}
+
+.sdd-shell-page .sdd-lesson-card {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 28px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e5e5ea;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+.sdd-shell-page .sdd-shell-note {
+    background: #fff3cd;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-weight: 700;
+}
+
+.sdd-shell-page .sdd-table tbody tr.sdd-row-mark,
+.sdd-shell-page .sdd-table tbody tr.sdd-row-mark td {
+    background: #fff3cd;
+}
+
+.sdd-shell-page .sdd-table-wrap {
+    overflow-x: auto;
+    margin: 0 0 16px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.sdd-shell-page .sdd-table-star {
+    table-layout: fixed;
+    min-width: 640px;
+}
+
+.sdd-shell-page .sdd-table-star th:nth-child(1),
+.sdd-shell-page .sdd-table-star td:nth-child(1) { width: 16%; }
+.sdd-shell-page .sdd-table-star th:nth-child(2),
+.sdd-shell-page .sdd-table-star td:nth-child(2) { width: 20%; }
+.sdd-shell-page .sdd-table-star th:nth-child(3),
+.sdd-shell-page .sdd-table-star td:nth-child(3) { width: 12%; }
+.sdd-shell-page .sdd-table-star th:nth-child(4),
+.sdd-shell-page .sdd-table-star td:nth-child(4) { width: 18%; }
+.sdd-shell-page .sdd-table-star th:nth-child(5),
+.sdd-shell-page .sdd-table-star td:nth-child(5) { width: 34%; }
+
+.sdd-shell-page .sdd-table-star td {
+    vertical-align: top;
+}
+
+.sdd-shell-page.sdd-setup-guide img,
+.sdd-shell-page .sdd-setup-guide img,
+.sdd-shell-page .sdd-lesson-card img:not(.sdd-plan-shot) {
+    width: auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 12px 0 0 !important;
+    border-radius: 8px;
+}
+
+.sdd-shell-page .sdd-setup-guide img.sdd-img-w800,
+.sdd-shell-page .sdd-lesson-card img.sdd-img-w800 {
+    width: 800px !important;
+    max-width: 100% !important;
+}
+
+.sdd-plan-frame {
+    display: none !important;
+}
+
+.sdd-plan-hover:hover .sdd-plan-frame,
+.sdd-plan-hover:focus-within .sdd-plan-frame {
+    display: block !important;
+    position: fixed !important;
+    z-index: 100000 !important;
+    top: 50% !important;
+    right: 16px !important;
+    bottom: auto !important;
+    left: auto !important;
+    width: 900px !important;
+    max-width: calc(100vw - 32px) !important;
+    max-height: 90vh !important;
+    overflow: auto;
+    margin: 0;
+    padding: 8px;
+    background: #ffffff;
+    border: 1px solid #e5e5ea;
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(65, 66, 96, 0.18);
+    transform: translateY(-50%) !important;
+}
+
+.sdd-plan-shot {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    border-radius: 6px;
+}
+
+@media (max-width: 800px) {
+    .sdd-plan-hover:hover .sdd-plan-frame,
+    .sdd-plan-hover:focus-within .sdd-plan-frame {
+        top: auto !important;
+        right: 12px !important;
+        bottom: 12px !important;
+        left: 12px !important;
+        width: auto !important;
+        max-height: 70vh !important;
+        transform: none !important;
+    }
+}
+
+.sdd-shell-page .sdd-shell-link {
+    overflow-wrap: anywhere;
+}
+
+.sdd-shell-page .sdd-shell-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 28px;
+    padding: 8px 16px;
+    background: #f5f5f7;
+    color: #6b7280;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.sdd-shell-page a:focus-visible,
+.sdd-shell-page .sdd-shell-top:focus-visible {
+    outline: 2px solid #414260;
+    outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+    .sdd-shell-page .sdd-shell-hedgedoc {
+        align-items: flex-start;
+    }
+
+    .sdd-shell-page .sdd-lesson-card {
+        padding: 16px;
+    }
 }

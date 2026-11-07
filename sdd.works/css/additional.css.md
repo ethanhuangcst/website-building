@@ -508,15 +508,38 @@ body.single-portfolio .project-content {
 }
 
 /* ===== [terminal] — hide duplicate Copy buttons ===== */
-/* Keep only the header .ss-terminal-copy; hide buttons injected onto <pre> */
+/* Keep only .ss-terminal > .ss-terminal-copy; hide buttons injected onto <pre> */
 .ss-terminal .copy-code-btn,
 .ss-terminal .code-block-wrap > button,
 .ss-terminal-code button {
-    display: none !important;
+	display: none !important;
 }
 
-.ss-terminal-header .ss-terminal-copy {
-    display: inline-flex !important;
+.ss-terminal > .ss-terminal-copy,
+.ss-terminal-bar .ss-terminal-copy {
+	display: inline-flex !important;
+}
+
+/* Plain [terminal]: white monospace on #1e1e1e (override theme code colors) */
+.sdd-lesson .ss-terminal,
+.sdd-setup-guide .ss-terminal {
+	background: #1e1e1e !important;
+}
+
+.sdd-lesson .ss-terminal-code,
+.sdd-setup-guide .ss-terminal-code,
+.sdd-lesson .ss-terminal-code code,
+.sdd-setup-guide .ss-terminal-code code,
+.sdd-lesson .ss-terminal-code code *,
+.sdd-setup-guide .ss-terminal-code code * {
+	color: #ffffff !important;
+	background: transparent !important;
+	font-family: Consolas, 'Courier New', Courier, monospace !important;
+}
+
+.sdd-setup-guide .ss-terminal pre.ss-terminal-code {
+	margin: 0 !important;
+	border: none !important;
 }
 
 /* ===== SDD tables ===== */
@@ -628,6 +651,219 @@ body.single-portfolio .project-content {
     background: #ffffff !important;
 }
 
+/* ===== SDD callout boxes (team doc, team steps) ===== */
+.sdd-callout {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 14px 16px;
+    background: #f5f5f7;
+    border-radius: 6px;
+    line-height: 1.65;
+    text-align: left !important;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    clear: both;
+}
+
+.sdd-callout-yellow {
+    border-left: 4px solid #fec41c;
+}
+
+.sdd-callout-teal {
+    border-left: 4px solid #10b8d2;
+}
+
+.sdd-callout ol,
+.sdd-callout ul {
+    margin: 0;
+    padding-left: 1.25em;
+}
+
+/* WPBakery lesson tabs — card frame + tab bar */
+.sdd-lesson-tabs.vc_tta-container,
+.vc_tta-container.sdd-lesson-tabs,
+.sdd-lesson-tabs.vc_tta {
+    border: 1px solid #e5e5ea !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    background: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(65, 66, 96, 0.06);
+    margin: 0 0 20px !important;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+}
+
+.sdd-lesson-tabs .vc_tta-tabs-container {
+    background: #f5f5f7 !important;
+    border-bottom: 1px solid #e5e5ea !important;
+}
+
+.sdd-lesson-tabs .vc_tta-panels-container {
+    background: #ffffff !important;
+    border: none !important;
+}
+
+.sdd-lesson-tabs .vc_tta-panel-body {
+    padding: 18px 20px !important;
+}
+
+.sdd-lesson-tabs .vc_tta-panel-body .wpb_text_column > .wpb_wrapper {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.sdd-lesson-tabs .vc_tta-panel-body .vc_column-inner {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+/* Tab body: fill panel width (default .sdd-lesson caps at 960px) */
+.sdd-lesson-tabs .vc_tta-panel-body .sdd-lesson-tab-body,
+.sdd-lesson-tabs .vc_tta-panel-body .sdd-setup-guide.sdd-lesson,
+.sdd-lesson-tabs .vc_tta-panel-body .sdd-lesson.sdd-setup-guide {
+    max-width: none !important;
+    width: 100% !important;
+    box-sizing: border-box;
+}
+
+.sdd-lesson-tabs .sdd-lesson-card,
+.sdd-lesson-tabs .sdd-git-windows {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+}
+
+/* Miro block sits below tabs — match tab panel / card frame width */
+.sdd-miro-section.sdd-lesson-tab-body,
+.sdd-miro-section.sdd-lesson {
+    max-width: none !important;
+    width: 100% !important;
+    box-sizing: border-box;
+}
+
+.sdd-lesson-card--miro {
+    padding-bottom: 0 !important;
+    overflow: hidden;
+}
+
+.sdd-miro-embed {
+    display: block;
+    width: calc(100% + 48px);
+    max-width: calc(100% + 48px);
+    margin: 0 -24px;
+    line-height: 0;
+}
+
+.sdd-miro-iframe,
+.sdd-lesson-card--miro iframe {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: min(72vh, 640px);
+    min-height: 480px;
+    border: 0 !important;
+    margin: 0;
+    border-radius: 0 0 9px 9px;
+    vertical-align: top;
+}
+
+/* ===== Lesson tab section cards (en-lesson1, etc.) ===== */
+
+.sdd-lesson-card {
+    margin: 28px 0;
+    padding: 22px 24px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    background: linear-gradient(160deg, #eef6fc 0%, #f8f9fb 55%, #f5f5f7 100%);
+    border: 1px solid #b8d4ea;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0, 60, 120, 0.06);
+}
+
+/* en-lesson1 cards also carry inline styles for WP paste; keep rules in sync */
+
+.sdd-lesson-card:first-child {
+    margin-top: 0;
+}
+
+.sdd-lesson-card:last-child {
+    margin-bottom: 0;
+}
+
+.sdd-lesson-card__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.sdd-lesson-card__head .sdd-sub-title,
+.sdd-lesson-card__head .sdd-step-title {
+    margin: 0 !important;
+}
+
+.sdd-lesson-card__badge {
+    display: inline-block;
+    padding: 5px 14px;
+    background: #0078d4;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    box-shadow: 0 1px 2px rgba(0, 120, 212, 0.35);
+}
+
+.sdd-lesson-card__inset {
+    margin: 0 0 18px;
+    padding: 12px 14px;
+    background: rgba(255, 255, 255, 0.72);
+    border-radius: 6px;
+    color: #414260;
+    line-height: 1.65;
+    font-size: 15px;
+}
+
+.sdd-lesson-card__warn {
+    margin: 16px 0 0;
+    padding: 14px 16px;
+    background: #fec41c;
+    color: #414260;
+    border-radius: 6px;
+    line-height: 1.75;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.sdd-lesson-card ol.sdd-lesson-card__steps {
+    margin: 0;
+    padding-left: 1.25rem;
+    color: #1d1d1f;
+    line-height: 1.75;
+    font-size: 15px;
+}
+
+.sdd-lesson-card ol.sdd-lesson-card__steps li {
+    margin-bottom: 14px;
+}
+
+.sdd-lesson-card ol.sdd-lesson-card__steps li:last-child {
+    margin-bottom: 0;
+}
+
+.sdd-lesson-card > img,
+.sdd-lesson-card img.alignnone,
+.sdd-lesson-card img.size-full,
+.sdd-lesson-card img.aligncenter {
+    border-radius: 8px;
+    border: 1px solid #e5e5ea;
+}
+
 .sdd-setup-guide pre {
     width: 100% !important;
     max-width: none !important;
@@ -698,6 +934,207 @@ body.single-portfolio .page-title .lead {
 /* Back to top / 返回顶部 → #page-top (account for sticky header) */
 #page-top {
     scroll-margin-top: 100px;
+}
+
+/* ===== Home credit + LinkedIn QR (right-aligned to portfolio .container) ===== */
+.sdd-home-credit-wrap.container,
+.container.sdd-home-credit-wrap {
+    display: block;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+.sdd-home-credit {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    width: 100%;
+    max-width: 100%;
+    margin: 28px 0 8px;
+    padding: 16px 0 8px;
+    box-sizing: border-box;
+    border-top: 1px solid #e5e5ea;
+    text-align: right;
+}
+
+.sdd-home-credit__name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: #6e6e73;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.sdd-home-credit__qr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    padding: 10px;
+    background: #f5f5f7;
+    border: 1px solid #e5e5ea;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+.sdd-home-credit__qr-img,
+.sdd-home-credit .sdd-home-credit__qr-img,
+.sdd-home-credit img {
+    display: block !important;
+    float: none !important;
+    width: 96px !important;
+    height: 96px !important;
+    max-width: 96px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 6px;
+    /* Crop baked-in "Linked-in" header from the PNG if present */
+    object-fit: cover;
+    object-position: center 72%;
+    background: #fff;
+}
+
+.sdd-home-credit__qr-label {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: none;
+    color: #1d1d1f;
+    line-height: 1;
+}
+
+@media (max-width: 767px) {
+    .sdd-home-credit {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 28px;
+        text-align: center;
+    }
+}
+
+/* ===== Learn: Scrum in SDD (/en/learn/, page-id-5073) ===== */
+/* Wrappers fill the iframe. Three columns share that width. Tiles follow the column. */
+body.page-id-5073,
+body.page-id-5073 .main-container,
+body.page-id-5073 .tlg-page-wrapper,
+body.page-id-5073 .wpb-content-wrapper,
+body.page-id-5073 .vc_row,
+body.page-id-5073 .vc_row > .container,
+body.page-id-5073 .vc_row > .container > .row,
+body.page-id-5073 .vc_column_container,
+body.page-id-5073 .vc_column-inner,
+body.page-id-5073 .wpb_wrapper,
+body.page-id-5073 section.projects,
+body.page-id-5073 section.projects > .container,
+body.page-id-5073 .project-content {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+    box-sizing: border-box;
+    background-color: #fafafa;
+}
+
+body.page-id-5073 .vc_row {
+    padding: 0 !important;
+}
+
+body.page-id-5073 .project-content {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    height: auto !important;
+}
+
+body.page-id-5073 .project-content::before,
+body.page-id-5073 .project-content::after {
+    content: none;
+    display: none;
+}
+
+body.page-id-5073 .project-content > .project {
+    position: static !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    float: none;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.page-id-5073 .project .image-box,
+body.page-id-5073 .project img,
+body.page-id-5073 .project .background-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    vertical-align: top;
+}
+
+.sdd-plan-frame {
+    display: none !important;
+}
+
+.sdd-plan-hover:hover .sdd-plan-frame,
+.sdd-plan-hover:focus-within .sdd-plan-frame {
+    display: block !important;
+    position: fixed !important;
+    z-index: 100000 !important;
+    top: 50% !important;
+    right: 16px !important;
+    bottom: auto !important;
+    left: auto !important;
+    width: 900px !important;
+    max-width: calc(100vw - 32px) !important;
+    max-height: 90vh !important;
+    overflow: auto;
+    margin: 0;
+    padding: 8px;
+    background: #ffffff;
+    border: 1px solid #e5e5ea;
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(65, 66, 96, 0.18);
+    transform: translateY(-50%) !important;
+}
+
+.sdd-plan-shot {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    border-radius: 6px;
+}
+
+@media (max-width: 800px) {
+    .sdd-plan-hover:hover .sdd-plan-frame,
+    .sdd-plan-hover:focus-within .sdd-plan-frame {
+        top: auto !important;
+        right: 12px !important;
+        bottom: 12px !important;
+        left: 12px !important;
+        width: auto !important;
+        max-height: 70vh !important;
+        transform: none !important;
+    }
 }
 
 

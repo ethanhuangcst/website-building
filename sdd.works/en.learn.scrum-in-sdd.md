@@ -1,0 +1,1 @@
+[vc_row][vc_column][tlg_portfolio pppage="12" layout="grid-3col" show_filter="No" filter="350"][/vc_column][/vc_row]

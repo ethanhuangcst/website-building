@@ -151,9 +151,7 @@ function sdd_terminal_shortcode( $atts, $content = null ) {
 	$uid = 'term-' . uniqid();
 
 	return '<div class="ss-terminal">'
-		. '<div class="ss-terminal-header">'
-		. '<span class="ss-terminal-dots"><i></i><i></i><i></i></span>'
-		. '<span class="ss-terminal-lang">' . esc_html( strtoupper( $atts['lang'] ) ) . '</span>'
+		. '<div class="ss-terminal-bar">'
 		. '<button type="button" class="ss-terminal-copy" data-target="' . esc_attr( $uid ) . '" title="' . esc_attr__( 'Copy code', 'sdd-works' ) . '">'
 		. '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M10.5 5.5V3.5C10.5 2.67 9.83 2 9 2H3.5C2.67 2 2 2.67 2 3.5V9C2 9.83 2.67 10.5 3.5 10.5H5.5" stroke="currentColor" stroke-width="1.4"/></svg>'
 		. '<span>' . esc_html__( 'Copy Code', 'sdd-works' ) . '</span>'
@@ -203,102 +201,102 @@ function sdd_terminal_enqueue_styles() {
 
 	$css = <<<'CSS'
 :root {
-	--ss-bg-code: #1e1e2e;
-	--ss-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-	--ss-font-mono: 'SF Mono', 'Fira Code', 'JetBrains Mono', Consolas, monospace;
+	--ss-terminal-bg: #1e1e1e;
+	--ss-terminal-text: #ffffff;
+	--ss-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	--ss-font-mono: Consolas, 'Courier New', Courier, monospace;
 }
 
 .ss-terminal {
 	border-radius: 8px;
-	overflow: hidden;
 	margin: 12px 0;
-	background: var(--ss-bg-code);
+	padding: 0;
+	background: var(--ss-terminal-bg);
 	width: 100%;
 	box-sizing: border-box;
 	text-align: left;
+	border: none;
+	box-shadow: none;
+	overflow: hidden;
 }
 
-.ss-terminal-header {
+.ss-terminal-bar {
 	display: flex;
+	justify-content: flex-end;
 	align-items: center;
-	padding: 10px 16px;
-	background: rgba(255,255,255,0.06);
-	border-bottom: 1px solid rgba(255,255,255,0.08);
-}
-
-.ss-terminal-dots {
-	display: flex;
-	gap: 6px;
-	margin-right: 12px;
-}
-
-.ss-terminal-dots i {
-	width: 10px;
-	height: 10px;
-	border-radius: 50%;
-	display: block;
-}
-
-.ss-terminal-dots i:nth-child(1) { background: #ff5f57; }
-.ss-terminal-dots i:nth-child(2) { background: #febc2e; }
-.ss-terminal-dots i:nth-child(3) { background: #28c840; }
-
-.ss-terminal-lang {
-	font-size: 11px;
-	color: rgba(255,255,255,0.4);
-	font-family: var(--ss-font-mono);
-	text-transform: uppercase;
-	letter-spacing: 0.5px;
+	padding: 8px 10px 0;
+	min-height: 0;
 }
 
 .ss-terminal-copy {
-	margin-left: auto;
+	position: static;
 	display: inline-flex;
 	align-items: center;
-	gap: 4px;
-	padding: 4px 10px;
+	gap: 6px;
+	padding: 6px 12px;
 	font-size: 12px;
-	color: rgba(255,255,255,0.5);
-	background: rgba(255,255,255,0.06);
-	border: 1px solid rgba(255,255,255,0.1);
-	border-radius: 5px;
+	line-height: 1;
+	color: #e8e8e8;
+	background: #3a3a3a;
+	border: 1px solid #4a4a4a;
+	border-radius: 6px;
 	cursor: pointer;
-	transition: all 0.2s ease;
+	transition: background 0.15s ease, border-color 0.15s ease;
 	font-family: var(--ss-font);
+	font-weight: 400;
+}
+
+.ss-terminal-copy svg {
+	flex-shrink: 0;
+	color: currentColor;
 }
 
 .ss-terminal-copy:hover {
-	color: #fff;
-	background: rgba(255,255,255,0.12);
-	border-color: rgba(255,255,255,0.2);
+	color: #ffffff;
+	background: #454545;
+	border-color: #555555;
 }
 
 .ss-terminal-copy.copied {
-	color: #28c840;
-	border-color: rgba(40,200,64,0.3);
+	color: #ffffff;
+	background: #2d4a2d;
+	border-color: #3d6a3d;
 }
 
 .ss-terminal-code {
 	margin: 0;
-	padding: 16px 20px;
+	padding: 6px 20px 16px;
 	overflow-x: auto;
 	font-family: var(--ss-font-mono);
 	font-size: 13px;
-	line-height: 1.6;
-	color: #cdd6f4;
+	font-weight: 400;
+	line-height: 1.5;
+	color: var(--ss-terminal-text);
 	background: transparent;
 	-webkit-overflow-scrolling: touch;
 	text-align: left;
 	white-space: pre-wrap;
 	word-break: break-word;
+	min-height: 1.5em;
+	letter-spacing: 0;
 }
 
 .ss-terminal-code code {
 	font-family: inherit;
-	background: transparent;
+	background: transparent !important;
 	padding: 0;
 	font-size: inherit;
-	color: inherit;
+	color: inherit !important;
+	font-weight: inherit;
+}
+
+.ss-terminal-code code *,
+.ss-terminal-code span {
+	color: inherit !important;
+	background: transparent !important;
+	font-family: inherit !important;
+	font-style: normal !important;
+	font-weight: inherit !important;
 }
 
 /* Hide duplicate copy buttons injected by other page scripts onto <pre> */
@@ -308,19 +306,30 @@ function sdd_terminal_enqueue_styles() {
 	display: none !important;
 }
 
-.ss-terminal-header .ss-terminal-copy {
+.ss-terminal > .ss-terminal-copy,
+.ss-terminal-bar .ss-terminal-copy {
 	display: inline-flex !important;
 }
 
 @media (max-width: 767px) {
+	.ss-terminal-bar {
+		padding: 6px 8px 0;
+	}
+
 	.ss-terminal-code {
 		font-size: 12px;
-		padding: 12px 14px;
+		line-height: 1.45;
+		padding: 6px 16px 14px;
+	}
+
+	.ss-terminal-copy {
+		padding: 5px 10px;
+		font-size: 11px;
 	}
 }
 CSS;
 
-	wp_register_style( 'sdd-terminal', false, array(), '1.0.0' );
+	wp_register_style( 'sdd-terminal', false, array(), '1.2.1' );
 	wp_enqueue_style( 'sdd-terminal' );
 	wp_add_inline_style( 'sdd-terminal', $css );
 }
@@ -364,7 +373,7 @@ function sdd_terminal_footer_script() {
 	window.setTimeout(function () { stripInjectedCopyButtons(); }, 1500);
 
 	document.addEventListener('click', function (e) {
-		var copyBtn = e.target.closest('.ss-terminal-header .ss-terminal-copy');
+		var copyBtn = e.target.closest('.ss-terminal-copy');
 		if (!copyBtn) return;
 		var targetId = copyBtn.dataset.target;
 		var codeEl = document.getElementById(targetId);

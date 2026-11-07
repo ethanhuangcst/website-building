@@ -2,12 +2,14 @@
 <div class="sdd-lesson" style="text-align: left; margin-bottom: 16px;"><a class="sdd-btn-home" href="https://sdd.works/en/home-en/">Back to Home</a></div>
 [/vc_column_text][vc_column_text css="" el_id="tools-prep-top"]
 <div class="sdd-lesson">
-<h1><span style="font-size: medium;">Rules</span></h1>
-<p style="font-size: 12pt;"></p>
-
+<h1><strong><span style="font-size: 12pt;">Rules</span></strong></h1>
 </div>
 [/vc_column_text][vc_column_text css=""]
-<h4 style="font-size: 14pt;"><strong>One of Ethan’s favorite Rules</strong></h4>
+<div class="sdd-lesson sdd-setup-guide sdd-lesson-tab-body" style="max-width: none; width: 100%; box-sizing: border-box;">
+<div class="sdd-lesson-card" style="width: 100%; box-sizing: border-box; margin: 0 0 28px; padding: 22px 24px; background: linear-gradient(160deg, #eef6fc 0%, #f8f9fb 55%, #f5f5f7 100%); border: 1px solid #b8d4ea; border-radius: 10px; box-shadow: 0 1px 3px rgba(0, 60, 120, 0.06);">
+<div class="sdd-lesson-card__head" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 14px;">
+<h4 class="sdd-step-title" style="margin: 0;">One of Ethan's favorite Rules</h4>
+</div>
 [terminal markdown]
 # Rule - Incremental Delivery
 
@@ -32,65 +34,17 @@ A user story is complete when all conditions in the `DoD` rule are satisfied.
 - Context-switching that leaves multiple things half-done
 - "I'll come back to this" code that never gets finished
 - Acceptance criteria that were never clearly defined before coding started
-[/terminal][/vc_column_text][vc_column_text css=""]
-<h4 style="font-size: 14pt;"><strong>Exercise - Edit a Definition of Done rule</strong></h4>
-<ul>
- 	<li style="font-size: 12pt;"><b>With your teammates, manually edit a Definition of Done rule</b></li>
- 	<li style="font-size: 12pt;"><b>Then ask AI to help improve it</b></li>
- 	<li style="font-size: 12pt;"><b>Load it into your IDE</b></li>
-</ul>
-[terminal markdown]
+[/terminal]
 
-# Rule - Definition of Done (DoD)
-
-A feature must meet **all** applicable items below before it may be marked done.
-
-## Category-1
-
-- [ ] Criteria 1
-- [ ] Criteria 2
-
-...
-
-## Category-2
-
-- [ ] Criteria 1
-- [ ] Criteria 2
-
-...
-
-## Category-3
-
-- [ ] Criteria 1
-- [ ] Criteria 2
-
-...
-
-## Category-4
-
-- [ ] Criteria 1
-- [ ] Criteria 2
-
-...
-
-## How to use this rule
-
-**During development**
-
-- Treat this checklist as the working guide; do not skip sections
-
-**When claiming done**
-
-- Check every applicable item; mark complete only when all pass
-- If any item fails, keep working until it passes
-
-**At acceptance**
-
-- User and developer confirm the checklist together
-- Record acceptance time and accepter when the project requires it
-
-[/terminal][/vc_column_text][vc_column_text css=""]
+</div>
+<div class="sdd-lesson-card" style="width: 100%; box-sizing: border-box; margin: 0; padding: 22px 24px; background: linear-gradient(160deg, #eef6fc 0%, #f8f9fb 55%, #f5f5f7 100%); border: 1px solid #b8d4ea; border-radius: 10px; box-shadow: 0 1px 3px rgba(0, 60, 120, 0.06);">
+<div class="sdd-lesson-card__head" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 14px;">
+<h4 class="sdd-step-title" style="margin: 0;">Exercise: create a new rule: show-test-report-on-feature-completion</h4>
+</div>
+</div>
+</div>
+[/vc_column_text][vc_column_text css=""]
 <div class="sdd-lesson" style="text-align: left; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea;"><a style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #f5f5f7; color: #6b7280; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;" href="#page-top">↑ Back to top</a></div>
-[/vc_column_text][/vc_column][/vc_row][vc_row][vc_column][vc_column_text css=""]
+[/vc_column_text][vc_column_text css=""]
 <div class="sdd-lesson" style="text-align: left; margin-bottom: 16px;"><a class="sdd-btn-home" href="https://sdd.works/en/home-en/">Back to Home</a></div>
-[/vc_column_text][/vc_column][/vc_row]
+[/vc_column_text][/vc_column][/vc_row][vc_row][vc_column][/vc_column][/vc_row]
